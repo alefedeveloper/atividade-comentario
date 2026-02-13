@@ -1,0 +1,1 @@
+Código consistente e bem dividido em partes. Isso ajuda bastante na organização.

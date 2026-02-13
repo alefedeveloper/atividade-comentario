@@ -1,0 +1,1 @@
+Estrutura clara e fácil de manter. Não encontrei problemas durante os testes.
